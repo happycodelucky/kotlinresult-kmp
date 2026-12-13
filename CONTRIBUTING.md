@@ -22,7 +22,7 @@ Apple targets and `mise run test:swift` need it).
 2. Keep the `expect`/`actual` seam tiny; push logic into `commonMain`.
 3. Public API that crosses to Swift? Apply CLAUDE.md §7 (SKIE) at design time.
 4. Adding a dependency? Web-search the latest stable and add it to
-   `gradle/libs.versions.toml` only. `mise run dependencies:outdated` helps.
+   `gradle/libs.versions.toml` only.
 5. Does the change reach consumers? Add a changeset — `mise run changeset` —
    and replace its *Unfilled* callout with the release note (see
    [`.changeset/README.md`](.changeset/README.md)). Its `change` level decides

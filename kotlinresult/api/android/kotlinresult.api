@@ -1,0 +1,40 @@
+public abstract interface annotation class com/happycodelucky/kotlinresult/InternalKotlinResultApi : java/lang/annotation/Annotation {
+}
+
+public final class com/happycodelucky/kotlinresult/Result {
+	public static final field Companion Lcom/happycodelucky/kotlinresult/Result$Companion;
+	public fun <init> (Ljava/lang/Object;)V
+	public fun <init> (Ljava/lang/Throwable;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun exceptionOrNull ()Ljava/lang/Throwable;
+	public static final fun failure (Ljava/lang/Throwable;)Lcom/happycodelucky/kotlinresult/Result;
+	public final fun fold (Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;)Ljava/lang/Object;
+	public final fun getAnyValue ()Ljava/lang/Object;
+	public final fun getOrDefault (Ljava/lang/Object;)Ljava/lang/Object;
+	public final fun getOrElse (Lkotlin/jvm/functions/Function1;)Ljava/lang/Object;
+	public final fun getOrNull ()Ljava/lang/Object;
+	public final fun getOrThrow ()Ljava/lang/Object;
+	public final fun getResult-d1pmJ48 ()Ljava/lang/Object;
+	public fun hashCode ()I
+	public final fun isFailure ()Z
+	public final fun isSuccess ()Z
+	public final fun map (Lkotlin/jvm/functions/Function1;)Lcom/happycodelucky/kotlinresult/Result;
+	public final fun mapCatching (Lkotlin/jvm/functions/Function1;)Lcom/happycodelucky/kotlinresult/Result;
+	public final fun onFailure (Lkotlin/jvm/functions/Function1;)Lcom/happycodelucky/kotlinresult/Result;
+	public final fun onSuccess (Lkotlin/jvm/functions/Function1;)Lcom/happycodelucky/kotlinresult/Result;
+	public final fun recover (Lkotlin/jvm/functions/Function1;)Lcom/happycodelucky/kotlinresult/Result;
+	public final fun recoverCatching (Lkotlin/jvm/functions/Function1;)Lcom/happycodelucky/kotlinresult/Result;
+	public static final fun success (Ljava/lang/Object;)Lcom/happycodelucky/kotlinresult/Result;
+	public final fun toStdlibResult-d1pmJ48 ()Ljava/lang/Object;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/happycodelucky/kotlinresult/Result$Companion {
+	public final fun failure (Ljava/lang/Throwable;)Lcom/happycodelucky/kotlinresult/Result;
+	public final fun success (Ljava/lang/Object;)Lcom/happycodelucky/kotlinresult/Result;
+}
+
+public final class com/happycodelucky/kotlinresult/ResultConversionsKt {
+	public static final fun toResult (Ljava/lang/Object;)Lcom/happycodelucky/kotlinresult/Result;
+}
+
