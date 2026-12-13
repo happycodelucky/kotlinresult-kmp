@@ -38,11 +38,17 @@ public fun <T> Result<T>.assertSuccess(): T {
  */
 public inline fun <reified E : Throwable> Result<*>.assertFailure(): E =
     when (val exception = exceptionOrNull()) {
-        null -> throw AssertionError("Expected a failure of ${E::class.simpleName}, but it succeeded with ${getOrNull()}")
+        null -> {
+            throw AssertionError("Expected a failure of ${E::class.simpleName}, but it succeeded with ${getOrNull()}")
+        }
 
-        is E -> exception
+        is E -> {
+            exception
+        }
 
-        else -> throw AssertionError(
-            "Expected a failure of ${E::class.simpleName}, but it failed with:\n${exception.stackTraceToString()}",
-        )
+        else -> {
+            throw AssertionError(
+                "Expected a failure of ${E::class.simpleName}, but it failed with:\n${exception.stackTraceToString()}",
+            )
+        }
     }
